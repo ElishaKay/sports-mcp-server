@@ -34,3 +34,8 @@ curl -X POST http://localhost:8080/ -H "Content-Type: application/json" -d '{
   }
 }' | jq .
 ```
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/cloudbet-sports-mcp-server).
+
